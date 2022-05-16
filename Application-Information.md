@@ -21,8 +21,7 @@ Being an open source project, HandBrake has contributors from all over the world
 
 Our core team is currently split between the EU, US and UK. The vast majority of contributions come from these regions. 
 
-HandBrake makes use of many 3rd party libraries. These are listed on our [Thanks](https://github.com/HandBrake/HandBrake/blob/master/THANKS.markdown) page.
-We cannot speak for, or confirm the country of origin for each project but suspect there is a bias towards the EU and US. 
+HandBrake makes use of many 3rd party libraries. These are listed on our [Thanks](https://github.com/HandBrake/HandBrake/blob/master/THANKS.markdown) page. Please refer to each individual project for more info.
 
 ## Can I use HandBrake in our business?
 
