@@ -6,7 +6,7 @@ HandBrake is a desktop application for transcoding video and audio files.
 
 HandBrake does not have a legal entity, sponsors or corporation managing the project.
 
-This is a hobby project run by a few hobbyist developers in our free time.
+This is a volunteer project run by a few developers in our free time.
 
 ## Does HandBrake require an internet connection or cloud services to operate?
 
@@ -29,7 +29,7 @@ Yes. HandBrake is free and open-source software and can be used in a business se
 
 ## Do you provide commercial grade support?
 
-No. Being a hobby project, we are not able to offer this. 
+No. Being a volunteer project, we are not able to offer this. 
 For help, [community support](https://handbrake.fr/community.php) is available via our forums or IRC chat.
 
 We also provide extensive [documentation](https://handbrake.fr/docs/)
