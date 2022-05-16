@@ -43,3 +43,7 @@ Our [Privacy Policy](https://handbrake.fr/privacy.php) can be found on the on ou
 ## Where is the Security Policy for HandBrake?
 
 Our [Security Policy](https://github.com/HandBrake/HandBrake/security/policy) can be found on GitHub
+
+We digitally sign our software releases with [OpenPGP](https://github.com/HandBrake/HandBrake/wiki/OpenPGP)
+
+We also provide [checksums](https://github.com/HandBrake/HandBrake/wiki/Checksums) for verification of the integrity of the download. 
