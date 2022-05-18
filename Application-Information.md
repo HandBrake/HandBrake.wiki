@@ -54,7 +54,7 @@ We also provide [checksums](https://github.com/HandBrake/HandBrake/wiki/Checksum
 
 If Update Checking is enabled:
 - HandBrake periodically makes a standard https call out to https://handbrake.fr/appcast.x86_64.xml.  
-  - This will appear in our web server log files (including the IP address of the internet connection used) in the same way that visiting https://HandBrake.fr would in your web browser. Our [Privacy Policy](https://handbrake.fr/privacy.php) applies to the usage of this information. 
+  - This will appear in our web server log files (including your IP address and may include the HandBrake version in the HTTP headers). 
   - The update check can be disabled in preferences.
 
 
