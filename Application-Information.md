@@ -46,3 +46,18 @@ Our [Security Policy](https://github.com/HandBrake/HandBrake/security/policy) ca
 We digitally sign our software releases with [OpenPGP](https://github.com/HandBrake/HandBrake/wiki/OpenPGP)
 
 We also provide [checksums](https://github.com/HandBrake/HandBrake/wiki/Checksums) for verification of the integrity of the download. 
+
+## Does the HandBrake app collect any information or telemetry from the system?
+
+- The HandBrake app does NOT collect any telemetry, usage statistics or log data from the machine.
+- The HandBrake app does NOT collect any information related to your source or encoded video content. 
+
+If Update Checking is enabled:
+- HandBrake periodically makes a standard https call out to https://handbrake.fr/appcast.x86_64.xml.  
+  - This will appear in our web server log files (including the IP address of the internet connection used) in the same way that visiting https://HandBrake.fr would in your web browser. Our [Privacy Policy](https://handbrake.fr/privacy.php) applies to the usage of this information. 
+  - The update check can be disabled in preferences.
+
+
+
+
+
