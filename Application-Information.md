@@ -18,11 +18,14 @@ HandBrake makes use of many 3rd party libraries. These are listed on our [Thanks
 
 ## Do you have an Address or Telephone Number?
 
-No. We do not have an office or telephone line or address of any kind. We have no legal entity behind the project. 
+No. We do not have an office or telephone line of any kind. We have no legal entity behind the project. 
 
 ## Can I use HandBrake in our business?
 
 Yes. HandBrake is free and open-source software and can be used in a business setting.
+
+Please see https://github.com/HandBrake/HandBrake/blob/master/LICENSE for our License information. 
+A full copy of the GPLv2 open source license is provided and can be referred to here: https://github.com/HandBrake/HandBrake/blob/master/COPYING
 
 ## Do you provide commercial grade support?
 
