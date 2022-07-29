@@ -8,13 +8,6 @@ HandBrake does not have a legal entity, sponsors or corporation managing the pro
 
 This is a volunteer project run by a few developers in our free time.
 
-## Does HandBrake require an internet connection or cloud services to operate?
-
-It does not require an internet connection or utilise any cloud services to perform these actions. 
-It runs entirely local to the machine it's been run on.
-
-HandBrake does have a built-in update checker that can be optionally used for software updates.
-
 ## Where is HandBrake's "Country of Origin"?
 
 Being an open source project, HandBrake has contributors from all over the world.
@@ -22,6 +15,10 @@ Being an open source project, HandBrake has contributors from all over the world
 Our core team is currently split between the EU, US and UK. The vast majority of contributions come from these regions. 
 
 HandBrake makes use of many 3rd party libraries. These are listed on our [Thanks](https://github.com/HandBrake/HandBrake/blob/master/THANKS.markdown) page. Please refer to each individual project for information about its origin.
+
+## Do you have an Address or Telephone Number?
+
+No. We do not have an office or telephone line or address of any kind. We have no legal entity behind the project. 
 
 ## Can I use HandBrake in our business?
 
@@ -46,6 +43,14 @@ Our [Security Policy](https://github.com/HandBrake/HandBrake/security/policy) ca
 We digitally sign our software releases with [OpenPGP](https://github.com/HandBrake/HandBrake/wiki/OpenPGP)
 
 We also provide [checksums](https://github.com/HandBrake/HandBrake/wiki/Checksums) for verification of the integrity of the download. 
+
+
+## Does HandBrake require an internet connection or cloud services to operate?
+
+It does not require an internet connection or utilise any cloud services to perform these actions. 
+It runs entirely local to the machine it's been run on.
+
+HandBrake does have a built-in update checker that can be optionally used for software updates.
 
 ## Does the HandBrake app collect any information or telemetry from the system?
 
