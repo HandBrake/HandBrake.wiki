@@ -33,6 +33,27 @@ Replacing the filename with the specific filename you wish to find the hash for.
 
 
 ## Current Release
+### Version (1.6.0)
+| File | Size | SHA256 |
+| ---| ---| ---|
+| HandBrake-1.6.0-arm64-Win_GUI.exe | 17.95 | e998bb2bcb486f2fa9b45b588d15d3af9e1420abfa19b6cf69c7ccfebacb26b3 |
+| HandBrake-1.6.0-arm64-Win_GUI.zip | 26.25 | 286b665d2b51938d9324c69108c9aff467ceffa0b1b437de61b334527104bfe7 |
+| HandBrake-1.6.0-source.tar.bz2 | 15.23 | 7f23c76038b7bf329089d0eb33c14898400fcc0426e310e87dc11e538c103cda |
+| HandBrake-1.6.0-x86_64-Win_GUI.exe | 21.95 | 7d9ff68493ce4fbe22d8c153ac35a996f7a18ce635f262dcb4c8a8e6bf4dad7d |
+| HandBrake-1.6.0-x86_64-Win_GUI.zip | 30.58 | e3e2b2847470cc413dcac74fba691ab8dc082193a891e4c8664ad4f344fac093 |
+| HandBrake-1.6.0-x86_64.flatpak | 28.7 | 897e8c2142a6a4bcd310f9df1340ff57de8678a16e43e27a8aaa89cfd6941983 |
+| HandBrake-1.6.0.dmg | 41.32 | 60e27cfb9c14daca790e9b1db0ed87de14830c424c6d68b8bae7d3ad4901f719 |
+| HandBrakeCLI-1.6.0-win-aarch64.zip | 16.34 | 9c716d3041fc6f0755837fe4ccd716b5b02cf9c0f8d19128928f664cfa4562d9 |
+| HandBrakeCLI-1.6.0-win-x86_64.zip | 20.79 | 72bdcceb44f3e05bdc8b98d2a2b8449ef78db9805d1b06b363d66e7787d7e62a |
+| HandBrakeCLI-1.6.0-x86_64.flatpak | 11.65 | c4de4bdb22d485adb0bfd989b83fa4396da07a3f339289a04af99235d4587ef0 |
+| HandBrakeCLI-1.6.0.dmg | 35.55 | 711d15c71e4c76aab42b0d2db9a72a4f53675eb9940042805b02d42aab95dfe1 |
+| LibHB-1.6.0-win-aarch64.zip | 16.75 | 115a88fbc354cd1a2d312bedc58bf0cea918f33dee9792838510dc92577b836c |
+| LibHB-1.6.0-win-x86_64.zip | 21.36 | 31c485144e4f18e443b2ce973c68a9700efc26556dec9acb52950411d223c3c9 |
+| Plugin.HandBrake.IntelMediaSDK-1.6.0-x86_64.flatpak | 108.67 | 99dcb1149dd03d1fc6585025d139b121da9a4d83433c0d01942582d7102f05a3 |
+
+
+## Previous Releases
+
 ### Version (1.5.1)
 | File | Size | SHA256 |
 | ---| ---| ---|
@@ -49,8 +70,6 @@ Replacing the filename with the specific filename you wish to find the hash for.
 | HandBrakeCLI-1.5.1.dmg | 32.06 | 328ad1fbacb855b644b63899450c004cb18e5e819ad519549c4c4bc863a60f90 |
 | Plugin.HandBrake.IntelMediaSDK-1.5.1-x86_64.flatpak | 58.31 | 61768dce2776df0220d18477e2f5bda8e7512583bff6e994157e691f532efe46 |
 
-
-## Previous Releases
 
 ### Version (1.5.0)
 | File | Size | SHA256 |
