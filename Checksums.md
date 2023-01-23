@@ -33,6 +33,28 @@ Replacing the filename with the specific filename you wish to find the hash for.
 
 
 ## Current Release
+
+### Version (1.6.1)
+| File | Size | SHA256 |
+| ---| ---| ---|
+| HandBrake-1.6.1-arm64-Win_GUI.exe | 16.38 | 7c42a7016f11955cbd7fd13f19c60089c467f127b3b566edeedc30a6b82ac8e8 |
+| HandBrake-1.6.1-arm64-Win_GUI.zip | 24.38 | 8b4d5c4d21c59da5900c09a68e77c1068efe0891bec79fbc91153b3248c6c060 |
+| HandBrake-1.6.1-source.tar.bz2 | 15.2 | 94ccfe03db917a91650000c510f7fd53f844da19f19ad4b4be1b8f6bc31a8d4c |
+| HandBrake-1.6.1-x86_64-Win_GUI.exe | 21.99 | 4477e27849780aca743000e2e20258b6b448b30d07b80f124a05c2c90ee99d2a |
+| HandBrake-1.6.1-x86_64-Win_GUI.zip | 30.62 | 09268732d21cc47d5787b6bef9a59f6c63a24529fea482660e4af82d1f9de07e |
+| HandBrake-1.6.1-x86_64.flatpak | 28.71 | 2587b74301579ea3c127887d135ed3b8151c72b429e23566d4619771393a9fd4 |
+| HandBrake-1.6.1.dmg | 41.32 | 3af46b84c1101f1a7c098581c1070d47263563c49f327c3e4eb28040885e6863 |
+| HandBrakeCLI-1.6.0-x86_64.flatpak | 11.65 | b8e6b34da59cd4db04db783b1e3c033177ff6df5b0e6553a1018ff0e92873982 |
+| HandBrakeCLI-1.6.1-win-aarch64.zip | 16.33 | 04b7abac123c05bc145a5c37581b552d4adaa224ef5d305addc4db663c7f5e8a |
+| HandBrakeCLI-1.6.1-win-x86_64.zip | 20.83 | 556fc4e42bc024c04e90e02019f25f213c92ad876a9208c16032a124d00361f0 |
+| HandBrakeCLI-1.6.1.dmg | 35.55 | b96fe8b363be2398f62efc1061f08992f93f748540f30262557889008b806009 |
+| LibHB-1.6.1-win-aarch64.zip | 16.75 | 5a0d21bbf7ad632555e3009e9cd88cb694e98a9f08759490a0ab2e4f53e4a5b5 |
+| LibHB-1.6.1-win-x86_64.zip | 21.4 | 8f46f4c961752d1b48676a4a740beeb141beb412955cb381f960ac83c9cf4378 |
+| Plugin.HandBrake.IntelMediaSDK-1.6.1-x86_64.flatpak | 126.69 | 7a18f9d3215406aab2d46412fee460e8d662bfc62bf0ac8b05d07ee605d97c1c |
+
+
+## Previous Releases
+
 ### Version (1.6.0)
 | File | Size | SHA256 |
 | ---| ---| ---|
@@ -50,9 +72,6 @@ Replacing the filename with the specific filename you wish to find the hash for.
 | LibHB-1.6.0-win-aarch64.zip | 16.75 | 115a88fbc354cd1a2d312bedc58bf0cea918f33dee9792838510dc92577b836c |
 | LibHB-1.6.0-win-x86_64.zip | 21.36 | 31c485144e4f18e443b2ce973c68a9700efc26556dec9acb52950411d223c3c9 |
 | Plugin.HandBrake.IntelMediaSDK-1.6.0-x86_64.flatpak | 108.67 | 99dcb1149dd03d1fc6585025d139b121da9a4d83433c0d01942582d7102f05a3 |
-
-
-## Previous Releases
 
 ### Version (1.5.1)
 | File | Size | SHA256 |
