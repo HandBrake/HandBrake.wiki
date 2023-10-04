@@ -50,10 +50,10 @@ We also provide [checksums](https://github.com/HandBrake/HandBrake/wiki/Checksum
 
 ## Does HandBrake require an internet connection or cloud services to operate?
 
-It does not require an internet connection or utilise any cloud services to perform these actions. 
-It runs entirely local to the machine it's been run on.
+No. It does not require an internet connection or utilise any cloud services to perform these actions. 
+It runs entirely local to the machine it's been run on and is not a service.
 
-HandBrake does have a built-in update checker that can be optionally used for software updates.
+HandBrake does have a built-in update checker that can be optionally used for software updates. This can be disabled in preferences and is opt-in.
 
 ## Does the HandBrake app collect any information or telemetry from the system?
 
