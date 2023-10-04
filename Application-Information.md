@@ -1,6 +1,6 @@
 ## What is HandBrake?
 
-HandBrake is a desktop application for transcoding video and audio files.
+HandBrake is an open source desktop application for transcoding video and audio files.
 
 ## Who runs the HandBrake Project? Is there a Legal Entity or Sponsor?
 
