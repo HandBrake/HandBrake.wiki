@@ -65,7 +65,10 @@ If Update Checking is enabled:
   - This will appear in our web server log files (including your IP address and may include the HandBrake version in the HTTP headers). 
   - The update check can be disabled in preferences.
 
+## What about 3rd party versions of HandBrake?
 
+Since HandBrake is open source and distributed under the GPL v2 license, anyone is free to publish their own, or modified versions of HandBrake. The HandBrake team has no control over 3rd party versions of the software so you should use caution when using 3rd party versions. 
 
+The official HandBrake application is only available via https://handbrake.fr  https://github.com/HandBrake/  and https://flathub.org/apps/fr.handbrake.ghb
 
 
