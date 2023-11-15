@@ -34,6 +34,23 @@ Replacing the filename with the specific filename you wish to find the hash for.
 
 ## Current Release
 
+### Version (1.7.0)
+| File | Size | SHA256 |
+| ---| ---| ---|
+| HandBrake-1.7.0-arm64-Win_GUI.exe | 17.76 | 36f39f4f579254e10040861227c0696f5ba2e25cc609d4a035c2e7b6184d793f |
+| HandBrake-1.7.0-arm64-Win_GUI.zip | 26.06 | ffb72f249f5d6017ec0828c2ce96f0b1bd04f6f07121ffc036cc9f6172834f6c |
+| HandBrake-1.7.0-source.tar.bz2 | 15.43 | 0a1ad417e921175417af0761dc47f7ba950c72b6351ec0dcbea5a5398bd6f6de |
+| HandBrake-1.7.0-x86_64-Win_GUI.exe | 21.67 | a60ec80c7475caa726e6bde2b7448b1d8b67de8d2b08347d1d87ece5032c970e |
+| HandBrake-1.7.0-x86_64-Win_GUI.zip | 30.34 | 7f3678f05384561777e06b6b14db392b4589dee1ec040e08b6ca2bd8517919ef |
+| HandBrake-1.7.0-x86_64.flatpak | 27.56 | f4b263f7127e27527b7cb7ef658622472ae3aa92cf4adf5fc065dd01d4f4afcf |
+| HandBrake-1.7.0.dmg | 40.4 | a712d2b865022293137e623296c281a4da0c8dbc4adb23a642783cc6c3237d08 |
+| HandBrakeCLI-1.7.0-x86_64.flatpak | 11.43 | 368d55a765eff7f5f1f4213781e1a70ab31f03c0de9e084006ab1b9841dd76a6 |
+| HandBrakeCLI-1.7.0.dmg | 33.37 | fa906e1b8bb884f269f9c5e6dda91a09928299f51ecd894820eb2288131ffa2e |
+| Plugin.HandBrake.IntelMediaSDK-1.7.0-x86_64.flatpak | 11.4 | 7a2e7149c713588b5609273c7688216d395468e0ef32741dc3dbad4f0a9c8ea9 |
+
+
+## Previous Releases
+
 ### Version (1.6.1)
 | File | Size | SHA256 |
 | ---| ---| ---|
@@ -51,8 +68,6 @@ Replacing the filename with the specific filename you wish to find the hash for.
 | LibHB-1.6.1-win-aarch64.zip | 16.75 | 5a0d21bbf7ad632555e3009e9cd88cb694e98a9f08759490a0ab2e4f53e4a5b5 |
 | LibHB-1.6.1-win-x86_64.zip | 21.4 | 8f46f4c961752d1b48676a4a740beeb141beb412955cb381f960ac83c9cf4378 |
 | Plugin.HandBrake.IntelMediaSDK-1.6.1-x86_64.flatpak | 126.69 | 7a18f9d3215406aab2d46412fee460e8d662bfc62bf0ac8b05d07ee605d97c1c |
-
-## Previous Releases
 
 ### Version (1.6.0)
 | File | Size | SHA256 |
