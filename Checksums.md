@@ -44,6 +44,8 @@ Replacing the filename with the specific filename you wish to find the hash for.
 | HandBrake-1.7.0-x86_64-Win_GUI.zip | 30.34 | 7f3678f05384561777e06b6b14db392b4589dee1ec040e08b6ca2bd8517919ef |
 | HandBrake-1.7.0-x86_64.flatpak | 27.56 | f4b263f7127e27527b7cb7ef658622472ae3aa92cf4adf5fc065dd01d4f4afcf |
 | HandBrake-1.7.0.dmg | 40.4 | a712d2b865022293137e623296c281a4da0c8dbc4adb23a642783cc6c3237d08 |
+| HandBrakeCLI-1.7.0-win-aarch64.zip | 15.85 | efc6912bde25e251a3b26ccfbf736a946323374a4255ae11d50b035f9f9c757a |
+| HandBrakeCLI-1.7.0-win-x86_64.zip | 20.27 | 8406302b7b8dfe7aaba82ce277169eaebfc6b86bae02c65acc94f899bfbfd56c |
 | HandBrakeCLI-1.7.0-x86_64.flatpak | 11.43 | 368d55a765eff7f5f1f4213781e1a70ab31f03c0de9e084006ab1b9841dd76a6 |
 | HandBrakeCLI-1.7.0.dmg | 33.37 | fa906e1b8bb884f269f9c5e6dda91a09928299f51ecd894820eb2288131ffa2e |
 | Plugin.HandBrake.IntelMediaSDK-1.7.0-x86_64.flatpak | 11.4 | 7a2e7149c713588b5609273c7688216d395468e0ef32741dc3dbad4f0a9c8ea9 |
