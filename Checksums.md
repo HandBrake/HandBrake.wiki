@@ -34,6 +34,25 @@ Replacing the filename with the specific filename you wish to find the hash for.
 
 ## Current Release
 
+### Version (1.7.3)
+| File | Size | SHA256 |
+| ---| ---| ---|
+| HandBrake-1.7.3-arm64-Win_GUI.exe | 16.7 | 78e5e2e7061136eb0066bbfa3759a27a45a20cd3280fa30e5fa369bd06a8d22e |
+| HandBrake-1.7.3-arm64-Win_GUI.zip | 24.79 | ed5287721beacef72b171a4641dac65b42862825cb9899336a67fea3954a26c2 |
+| HandBrake-1.7.3-source.tar.bz2 | 8.99 | 228681e9f361a69f1e813a112e9029d90fcf89e54172e7ff1863ce1995eae79a |
+| HandBrake-1.7.3-x86_64-Win_GUI.exe | 22.54 | f80829d30029ba255675929587f2b6665de2790e52b24845b92d1427c8893264 |
+| HandBrake-1.7.3-x86_64-Win_GUI.zip | 31.47 | 570eaec8e323cb7a44a107ee0089c27470f302fe16cb9d34a22b570c1087a4e9 |
+| HandBrake-1.7.3-x86_64.flatpak | 23.75 | 73b798a9325a3f652692d33bc3a575dd39d2fd60507007367379ee40d6749a11 |
+| HandBrake-1.7.3.dmg | 40.36 | a4db4c6bfb43cf5aa08c6c27f4a2fa24fc47deaf9c84b78c4185ea3fc9ac46ae |
+| HandBrakeCLI-1.7.3-win-aarch64.zip | 16.17 | a6e184ae382448a2b3985685ab03cc4ea72b3a790cbc019d7213a1f80c1ebdbb |
+| HandBrakeCLI-1.7.3-win-x86_64.zip | 20.94 | 4ac20aa58876dc173e1bb6c8f3bf2a75cbe5683482b62b839b514bc1f32c8dbb |
+| HandBrakeCLI-1.7.3-x86_64.flatpak | 11.44 | c1b5a9aef7649fdfebaf9acf7c5a421eab25168220e05a8a33e89664e04dcf8b |
+| HandBrakeCLI-1.7.3.dmg | 33.47 | aa6039c6e7a7bcecff333540459feee3d257b60b41a63f3562912be6b72ab4af |
+| Plugin.HandBrake.IntelMediaSDK-1.7.3-x86_64.flatpak | 11.34 | 836e783e47514652c9c1b3ab9dd1249ecd9334eb98782aca1c158e787dbdd573 |
+
+
+## Previous Releases
+
 ### Version (1.7.2)
 | File | Size | SHA256 |
 | ---| ---| ---|
@@ -49,8 +68,6 @@ Replacing the filename with the specific filename you wish to find the hash for.
 | HandBrakeCLI-1.7.2-x86_64.flatpak | 11.43 | 64a505d2a25394bf1d76ab6c971c64c6a0e2f6f63538176e3b47fb05d573c180 |
 | HandBrakeCLI-1.7.2.dmg | 33.49 | 4211f704e8fa39968a85b23b880ee5bfaf7b575dca1fecfc94788fe449d38666 |
 | Plugin.HandBrake.IntelMediaSDK-1.7.2-x86_64.flatpak | 11.33 | 792d548b9d96b003b83f403318726a062c7883129c5cfd6c9c1e47633abcd4f1 |
-
-## Previous Releases
 
 ### Version (1.7.1)
 | File | Size | SHA256 |
