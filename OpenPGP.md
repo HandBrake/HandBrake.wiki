@@ -34,9 +34,10 @@ You can print the imported key's fingerprint and unique id by running `gpg2 --fi
 
 ```
 $ gpg2 --fingerprint HandBrake || gpg --fingerprint HandBrake
-pub   rsa4096 2017-05-08 [SC] [expires: 2024-03-09]
-      1629 C061 B3DD E7EB 4AE3  4B81 021D B8B4 4E4A 8645
-uid           [ unknown] HandBrake Team <developers@handbrake.fr>
+pub   rsa4096 2017-05-08 [SC] [expires: 2025-10-10]
+      1629C061B3DDE7EB4AE34B81021DB8B44E4A8645
+uid           [unknown] HandBrake Team <developers@handbrake.fr>
+sub   rsa4096 2017-05-08 [E] [expires: 2025-10-10]
 ```
 
 ## Verifying downloaded files using the command line
