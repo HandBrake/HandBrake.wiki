@@ -43,6 +43,8 @@ Replacing the filename with the specific filename you wish to find the hash for.
 | HandBrake-1.8.0-source.tar.bz2 | 8.97 | 8b1df7d6aa7aa3c2e12978f3473e301c4b60b4fedc749b75aa6f310b80310cef |
 | HandBrake-1.8.0-x86_64-Win_GUI.exe | 22.7 | a75c643d7260bd49401c1d45e0a326cc3bfab3a03467d210169f086ebaad1c18 |
 | HandBrake-1.8.0-x86_64-Win_GUI.zip | 31.54 | ad5b400b72e05a933527fcc3a0cbc9e238e8e994bcc2cdefbd36a431cd80109a |
+| HandBrakeCLI-1.8.0-win-aarch64.zip | 15.97 | ee32adbc2632bada50d240aec95b9a78071c12ccfed14269d415043f52d05835 |
+| HandBrakeCLI-1.8.0-win-x86_64.zip | 21.53 | 2afa343842b6c4ef4313771b5a89a78b8006e4fbefe59cc31fbea14e8886eb62 |
 | HandBrake-1.8.0-x86_64.flatpak | 24.66 | f28e8b43245f1dc766fd2a326863217021913920ad53da842f7f5f42148a5b09 |
 | HandBrake-1.8.0.dmg | 39.44 | e203108deaa8eda471fc6d27ca31b361cdd8bfe14ae41602d3581872e11da1a0 |
 | HandBrakeCLI-1.8.0-x86_64.flatpak | 11.83 | fcd21381cd5cb9100e2990aba2c20113e1dbb749e9d2e5aed0eb9710eee359bd |
