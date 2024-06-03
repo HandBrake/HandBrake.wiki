@@ -34,6 +34,9 @@ For help, [community support](https://handbrake.fr/community.php) is available v
 
 We also provide extensive [documentation](https://handbrake.fr/docs/)
 
+## Do I need an account to use HandBrake?
+
+No, HandBrake runs entirely locally on your system. No account is required to use it. 
 
 ## Where is the Privacy Policy for HandBrake?
 
@@ -55,6 +58,10 @@ It runs entirely local to the machine it's been run on and is not a service.
 
 HandBrake does have a built-in update checker that can be optionally used for software updates. This can be disabled in preferences and is opt-in.
 
+## Does HandBrake Integrate with any social media platforms?
+
+No, HandBrake does not use or integrate to any social media platform. 
+
 ## Does the HandBrake app collect any information or telemetry from the system?
 
 - The HandBrake app does NOT collect any telemetry, usage statistics or log data from the machine.
@@ -71,7 +78,4 @@ Since HandBrake is open source and distributed under the GPL v2 license, anyone 
 
 The official HandBrake application is only available via https://handbrake.fr  https://github.com/HandBrake/  and https://flathub.org/apps/fr.handbrake.ghb
 
-## Does HandBrake Integrate with any social media platforms?
-
-No, HandBrake does not use or integrate to any social media platform. 
 
