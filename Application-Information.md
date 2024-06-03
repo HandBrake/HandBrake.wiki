@@ -2,6 +2,8 @@
 
 HandBrake is an open source desktop application for transcoding video and audio files.
 
+For more information on what the application does and how to use it, please see our [documentation](https://handbrake.fr/docs/en/latest/introduction/about.html)
+
 ## Who runs the HandBrake Project? Is there a Legal Entity or Sponsor?
 
 HandBrake does not have a legal entity, sponsors or corporation managing the project.
