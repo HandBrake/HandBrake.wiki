@@ -71,4 +71,7 @@ Since HandBrake is open source and distributed under the GPL v2 license, anyone 
 
 The official HandBrake application is only available via https://handbrake.fr  https://github.com/HandBrake/  and https://flathub.org/apps/fr.handbrake.ghb
 
+## Does HandBrake Integrate with any social media platforms?
+
+No, HandBrake does not use or integrate to any social media platform. 
 
