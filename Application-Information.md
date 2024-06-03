@@ -18,7 +18,7 @@ HandBrake makes use of many 3rd party libraries. These are listed on our [Thanks
 
 ## Do you have an Address or Telephone Number?
 
-No. We do not have an office or telephone line of any kind. We have no legal entity behind the project. 
+No. We do not have an office or telephone line. There is no legal entity behind the project. 
 
 ## Can I use HandBrake in our business?
 
