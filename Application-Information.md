@@ -4,10 +4,13 @@ HandBrake is an open source desktop application for transcoding video and audio 
 
 For more information on what the application does and how to use it, please see our [documentation](https://handbrake.fr/docs/en/latest/introduction/about.html)
 
+## Where can I find the official HandBrake website?
+
 The official website is https://handbrake.fr
 The project development is on Github under https://github.com/HandBrake/
 
-All other websites that mention / offer HandBrake are 3rd party and not associated with this project.
+**All other websites** that mention / offer HandBrake are 3rd party and not associated with this project.
+Please use caution when using 3rd party sites and watch out for possible scams!
 
 ## Who runs the HandBrake Project? Is there a Legal Entity or Sponsor?
 
