@@ -29,7 +29,7 @@ Yes. HandBrake is free and open-source software and can be used in a business se
 Please see https://github.com/HandBrake/HandBrake/blob/master/LICENSE for our License information. 
 A full copy of the GPLv2 open source license is provided and can be referred to here: https://github.com/HandBrake/HandBrake/blob/master/COPYING
 
-## Do you provide commercial grade support?
+## Do you provide commercial grade support or warranty?
 
 No. Being a volunteer project, we are not able to offer this. 
 For help, [community support](https://handbrake.fr/community.php) is available via our forums or IRC chat.
