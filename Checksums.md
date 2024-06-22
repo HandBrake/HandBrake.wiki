@@ -37,17 +37,18 @@ Replacing the filename with the specific filename you wish to find the hash for.
 ### Version (1.8.1)
 | File | Size | SHA256 |
 | ---| ---| ---|
-| HandBrake-1.8.1-arm64-Win_GUI.exe |  | 2a3ac4406a6f3d85de2f5db2cdb8d83b76d7a33553ac2bebd587972280613ca9 |
-| HandBrake-1.8.1-source.tar.bz2 |  | f411d54b1760b61b2361343ffa8f9d857f228cd477f885659e0322b619adee90 |
-| HandBrake-1.8.1-x86_64-Win_GUI.exe |  | fa3b9064e1f1732a751bad9fa9512f50b9b39877aefc0604b46eb941488db6dc |
-| HandBrake-1.8.1-x86_64-Win_GUI.zip |  | 5a25949ddba73822211bdab21d03a4956d567605d996d5956d1a755f7064d341 |
-| HandBrake-1.8.1-x86_64.flatpak |  | 2415f1f3f7db11f10f70c6414e2fc82bfa1dc2c65dcaa3cc9e6225e656ee5099 |
-| HandBrake-1.8.1.dmg |  | 6ce7a063acdd8c4c55b79543181d1e8ff251d0d40e8d4e573d218708473cd4a8 |
-| HandBrake.Plugin.IntelMediaSDK-1.8.1-x86_64.flatpak |  | fec4d795dd821edf48b946c471584e1ebefd1f26a93b7369716e09747473841d |
-| HandBrakeCLI-1.8.1-win-aarch64.zip |  | b17dd2da077bb4860914fbe17147503e520946a4551b74d993edab3f44a5c087 |
-| HandBrakeCLI-1.8.1-win-x86_64.zip |  | c9612d89b49510236cc1705838d69fbc36d6169ee45555b74728cc6cbe46392f |
-| HandBrakeCLI-1.8.1-x86_64.flatpak |  | 1682b15a6c964ab9f4468fa8f4f0ba5f6db2075864406ddfd3da0a6d3261d2a4 |
-| HandBrakeCLI-1.8.1.dmg |  | 333f21c16eb31126b0d11a2eaa126a514b9dcd97bff7ee2ae009299daf2e217a |
+| HandBrake-1.8.1-arm64-Win_GUI.exe | 16.41 | 2a3ac4406a6f3d85de2f5db2cdb8d83b76d7a33553ac2bebd587972280613ca9 |
+| HandBrake-1.8.1-source.tar.bz2 | 8.96 | f411d54b1760b61b2361343ffa8f9d857f228cd477f885659e0322b619adee90 |
+| HandBrake-1.8.1-x86_64-Win_GUI.exe | 22.68 | fa3b9064e1f1732a751bad9fa9512f50b9b39877aefc0604b46eb941488db6dc |
+| HandBrake-1.8.1-x86_64-Win_GUI.zip | 31.46 | 5a25949ddba73822211bdab21d03a4956d567605d996d5956d1a755f7064d341 |
+| HandBrake-1.8.1-x86_64.flatpak | 23.92 | 2415f1f3f7db11f10f70c6414e2fc82bfa1dc2c65dcaa3cc9e6225e656ee5099 |
+| HandBrake-1.8.1.dmg | 39.46 | 6ce7a063acdd8c4c55b79543181d1e8ff251d0d40e8d4e573d218708473cd4a8 |
+| HandBrake.Plugin.IntelMediaSDK-1.8.1-x86_64.flatpak | 11.84 | fec4d795dd821edf48b946c471584e1ebefd1f26a93b7369716e09747473841d |
+| HandBrakeCLI-1.8.1-win-aarch64.zip | 15.97 | b17dd2da077bb4860914fbe17147503e520946a4551b74d993edab3f44a5c087 |
+| HandBrakeCLI-1.8.1-win-x86_64.zip | 21.47 | c9612d89b49510236cc1705838d69fbc36d6169ee45555b74728cc6cbe46392f |
+| HandBrakeCLI-1.8.1-x86_64.flatpak | 11.46 | 1682b15a6c964ab9f4468fa8f4f0ba5f6db2075864406ddfd3da0a6d3261d2a4 |
+| HandBrakeCLI-1.8.1.dmg | 33.65 | 333f21c16eb31126b0d11a2eaa126a514b9dcd97bff7ee2ae009299daf2e217a |
+
 
 ## Previous Releases
 
