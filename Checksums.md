@@ -34,6 +34,26 @@ Replacing the filename with the specific filename you wish to find the hash for.
 
 ## Current Release
 
+### Version (1.8.2)
+| File | Size | SHA256 |
+| ---| ---| ---|
+| HandBrake-1.8.2-arm64-Win_GUI.exe | 16.42 | bf27e271cde31e96fb28df7951e25abefe97494eaacaf586d0612de7ee50116a |
+| HandBrake-1.8.2-arm64-Win_GUI.zip | 24.38 | 612f34462d91d0bc7b5a24675b448d85b52680d55abef59321b2f8c88e5ae575 |
+| HandBrake-1.8.2-source.tar.bz2 | 8.97 | aba13abb550cc57847010b1a6bdf2c2cf76f5fcdf97616fa184b7f4639f5541b |
+| HandBrake-1.8.2-x86_64-Win_GUI.exe | 22.68 | e4c3c965ed05492f73fa261d2e2560ed9f0506474956eefab176c44ee709a1ab |
+| HandBrake-1.8.2-x86_64-Win_GUI.zip | 31.47 | 9cc3b545ec35c5a882e02a3f5e54d634eda7e8ab73f69c436b608dafaf883c5c |
+| HandBrake-1.8.2-x86_64.flatpak | 23.94 | c92e9e5384a45882a624ea038ab10d246736529d57c729abcdc9f4958e5d0c36 |
+| HandBrake-1.8.2.dmg | 39.47 | a59dc16b6aa6ce5041672620b3eebe2e51bb3205e4bd0a562359cbf1323b2d84 |
+| HandBrake.Plugin.IntelMediaSDK-1.8.2-x86_64.flatpak | 11.84 | 613c2a1d82f7f5c35b1dcdceaccea73d36fb416bd92572346e90bbeca4ed8ee3 |
+| HandBrakeCLI-1.8.2-win-aarch64.zip | 15.97 | 75a81d2c12e31135bdb52c0fbb2953d638ef487c989b04d4a04c9403deb33617 |
+| HandBrakeCLI-1.8.2-win-x86_64.zip | 21.47 | 7fc6775531774609f15fce04dc5c9ebb4ca5a647d8694dd62e8736cbff66d060 |
+| HandBrakeCLI-1.8.2-x86_64.flatpak | 11.46 | 689955210c5866a272798dc1c450ae891a59ad817013b82d3949dfbec0531f8d |
+| HandBrakeCLI-1.8.2.dmg | 33.65 | 4dfc3d70ef5b60c86fd8cac87e2174eb6bac32a01f9c3e9c5e22f3cb122646c5 |
+
+
+
+## Previous Releases
+
 ### Version (1.8.1)
 | File | Size | SHA256 |
 | ---| ---| ---|
@@ -48,9 +68,6 @@ Replacing the filename with the specific filename you wish to find the hash for.
 | HandBrakeCLI-1.8.1-win-x86_64.zip | 21.47 | c9612d89b49510236cc1705838d69fbc36d6169ee45555b74728cc6cbe46392f |
 | HandBrakeCLI-1.8.1-x86_64.flatpak | 11.46 | 1682b15a6c964ab9f4468fa8f4f0ba5f6db2075864406ddfd3da0a6d3261d2a4 |
 | HandBrakeCLI-1.8.1.dmg | 33.65 | 333f21c16eb31126b0d11a2eaa126a514b9dcd97bff7ee2ae009299daf2e217a |
-
-
-## Previous Releases
 
 ### Version (1.8.0)
 | File | Size | SHA256 |
