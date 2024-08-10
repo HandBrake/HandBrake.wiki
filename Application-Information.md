@@ -44,9 +44,9 @@ For help, [community support](https://handbrake.fr/community.php) is available v
 
 We also provide extensive [documentation](https://handbrake.fr/docs/)
 
-## Do I need an account to use HandBrake?
+## Do I need an account or subscription to use HandBrake?
 
-No, HandBrake runs entirely locally on your system. No account is required to use it. 
+No, HandBrake runs entirely locally on your system. No account or subscription is required to use it. 
 
 ## Where is the Privacy Policy for HandBrake?
 
