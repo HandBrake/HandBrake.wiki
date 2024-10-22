@@ -63,6 +63,9 @@ We digitally sign our software releases with [OpenPGP](https://github.com/HandBr
 
 We also provide [checksums](https://github.com/HandBrake/HandBrake/wiki/Checksums) for verification of the integrity of the download. 
 
+## How long will a version of HandBrake be supported?
+
+We do not provide end-of-life dates for HandBrake Versions. When new major versions are released, old versions will no longer receive updates.
 
 ## Does HandBrake require an internet connection or cloud services to operate?
 
@@ -91,4 +94,7 @@ Since HandBrake is open source and distributed under the GPL v2 license, anyone 
 
 The official HandBrake application is only available via https://handbrake.fr  https://github.com/HandBrake/  and https://flathub.org/apps/fr.handbrake.ghb
 
+## Is HandBrake available on any App Stores?
+HandaBrake is only available through https://handbrake.fr, https://github.com/HandBrake
 
+For Linux users, HandBrake is additionally available on  [FlatHub](https://flathub.org/apps/fr.handbrake.ghb)
