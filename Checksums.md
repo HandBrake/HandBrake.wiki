@@ -34,6 +34,24 @@ Replacing the filename with the specific filename you wish to find the hash for.
 
 ## Current Release
 
+### Version (1.9.1)
+| File | Size | SHA256 |
+| ---| ---| ---|
+| HandBrake-1.9.1-arm64-Win_GUI.exe | 16.81 | c3361a62e865797d71d98eba4c33fbf97cae4943dc24c97f3affd38609dab907 |
+| HandBrake-1.9.1-arm64-Win_GUI.zip | 24.89 | 8c545febc4a10e3440fce88bbf9330bbc0491fd8230b558f1216490ff1288884 |
+| HandBrake-1.9.1-source.tar.bz2 | 8.99 | d7678a38664f00f2fe03679b15f70ecca15a44da858aa04c0fcf1d20266fe694 |
+| HandBrake-1.9.1-x86_64-Win_GUI.exe | 23.12 | 9bdb3c527d63d9b0382c23925b548cf729b2d2805d449d6cfe6be81bae0ca1a9 |
+| HandBrake-1.9.1-x86_64-Win_GUI.zip | 31.82 | a768b73ac6faf9c921f47fc7d2acbef386ceece4bfbc261af2a5fb3b8796e859 |
+| HandBrake-1.9.1-x86_64.flatpak | 24.81 | ef4ecd652972b28e7626b2a92a352d4f9348b5bfaa98ff80c870ddf3b89e149b |
+| HandBrake-1.9.1.dmg | 40.38 | b8562df7b00afd949d2070eb4f9113cf9232f1ed40812e75ecc3413ab1955d19 |
+| HandBrake.Plugin.IntelMediaSDK-1.9.1-x86_64.flatpak | 12.13 | 5c3743b9399864e0b4b4d7abc3a8b51bd7cb97040d240398b456066b3b7af575 |
+| HandBrakeCLI-1.9.1-win-aarch64.zip | 16.38 | d9b2fe1167d2df8907b6309e0282e37ca20ae27032bcfaac7d8ff4b551ae1c95 |
+| HandBrakeCLI-1.9.1-win-x86_64.zip | 21.68 | b744e2a077c8cf1cd9905ea6be0f7080208e74aba81e4930a12d8c013c1440fe |
+| HandBrakeCLI-1.9.1.dmg | 34.38 | 94f7271786f37590e4c84fa0d9672823be1dcd88e7fd3990f4f83d73027fc3ac |
+
+
+## Previous Releases
+
 ### Version (1.9.0)
 | File | Size | SHA256 |
 | ---| ---| ---|
@@ -49,8 +67,6 @@ Replacing the filename with the specific filename you wish to find the hash for.
 | HandBrakeCLI-1.9.0-win-x86_64.zip | 21.67 | cf08efa3f63e14e0687d112b5793805f8bdfea73cdd1e36723817f021ff9b674 |
 | HandBrakeCLI-1.9.0-x86_64.flatpak | 11.84 | a87b54b1fcde4dd87fc32777c2dc7b24aa179f12d44d08a349f91e7bc3281fda |
 | HandBrakeCLI-1.9.0.dmg | 34.37 | a523d9bec4debc8cdbc7977ea49fe0b1d12063e3e2144888aff968e88fb5accb |
-
-## Previous Releases
 
 ### Version (1.8.2)
 | File | Size | SHA256 |
