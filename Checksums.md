@@ -34,6 +34,27 @@ Replacing the filename with the specific filename you wish to find the hash for.
 
 ## Current Release
 
+### Version (1.9.2)
+| File | Size | SHA256 |
+| ---| ---| ---|
+| HandBrake-1.9.2-arm64-Win_GUI.exe | 16.81 | d508eecebb0a856b6070fae836172f87120ccd308278653cb9fb5d898d5dd574 |
+| HandBrake-1.9.2-arm64-Win_GUI.zip | 24.9 | d3c935afe4d0c14aef0b08d76ee236a5a79a6ac17fa5f47d6cd6b9688da1c4e4 |
+| HandBrake-1.9.2-source.tar.bz2 | 8.99 | f56696b9863a6c926c0eabdcb980cece9aa222c650278d455ac6873d3220ce49 |
+| HandBrake-1.9.2-x86_64-Win_GUI.exe | 23.15 | 9f8e649d9ec9ddf532ef82e2fb9f32ff0009ae2f8c124bcabfb0846dff9f585c |
+| HandBrake-1.9.2-x86_64-Win_GUI.zip | 31.82 | 885a13687fbc7e3b3c4e8858b13e089a2a22d2b9c2faa2875da2d21511c6071d |
+| HandBrake-1.9.2-x86_64.flatpak | 24.79 | 4afb9769fd5dc45e79e515932eacc887354d0622c6abf90d7bc2ecb845d078ad |
+| HandBrake-1.9.2.dmg | 40.38 | 61a57c53311a0ca23e58367f512134af99428c14ac3a62665f245fc5e46c3791 |
+| HandBrake.Plugin.IntelMediaSDK-1.9.2-x86_64.flatpak | 12.13 | 72877efd376b63da12348083697eab53f3782a1964c70fd9b286a32704cd7475 |
+| HandBrakeCLI-1.9.2-win-aarch64.zip | 16.38 | c82632f01ca021c06da473266f43c9d35e8b118aca0ecec03ef1f9c0408b0d9c |
+| HandBrakeCLI-1.9.2-win-x86_64.zip | 21.68 | cc875eda177a4105b99664136719c893db989a4456c4d3a9fc9e8d8742018413 |
+| HandBrakeCLI-1.9.2-x86_64.flatpak | 11.85 | 2e2006766ad3f88c7087f377f12cd0e5650b556f530e8074519bb2ada31a400b |
+| HandBrakeCLI-1.9.2.dmg | 34.38 | d38beb1b503e0fe75774a1eb0b819b0729e9dc7464fbbce439993fbf95921cf3 |
+| LibHB-1.9.2-win-aarch64.zip | 16.65 | e66f8e1578539f5d8409e695cf3208953ccc7ae1696f5ddc145b2f191e34a032 |
+| LibHB-1.9.2-win-x86_64.zip | 22.16 | 44886b7391349ca0e1e3b9077b06426807fe30c84e2cd74506d5fe69112c5b8e |
+
+
+## Previous Releases
+
 ### Version (1.9.1)
 | File | Size | SHA256 |
 | ---| ---| ---|
@@ -48,9 +69,6 @@ Replacing the filename with the specific filename you wish to find the hash for.
 | HandBrakeCLI-1.9.1-win-aarch64.zip | 16.38 | d9b2fe1167d2df8907b6309e0282e37ca20ae27032bcfaac7d8ff4b551ae1c95 |
 | HandBrakeCLI-1.9.1-win-x86_64.zip | 21.68 | b744e2a077c8cf1cd9905ea6be0f7080208e74aba81e4930a12d8c013c1440fe |
 | HandBrakeCLI-1.9.1.dmg | 34.38 | 94f7271786f37590e4c84fa0d9672823be1dcd88e7fd3990f4f83d73027fc3ac |
-
-
-## Previous Releases
 
 ### Version (1.9.0)
 | File | Size | SHA256 |
