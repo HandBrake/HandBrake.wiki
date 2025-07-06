@@ -4,6 +4,8 @@ HandBrake is an open source desktop application for transcoding video and audio 
 
 For more information on what the application does and how to use it, please see our [documentation](https://handbrake.fr/docs/en/latest/introduction/about.html)
 
+HandBrake is free software and NO purchase is required. 
+
 ## Where can I find the official HandBrake website?
 
 The official website is https://handbrake.fr
@@ -82,6 +84,13 @@ HandBrake does have a built-in update checker that can be optionally used for so
 ## Does HandBrake Integrate with any social media platforms?
 
 No, HandBrake does not use or integrate to any social media platform. 
+
+## Can you provide accessibility documentation? 
+
+No, we do not provide any documentation on accessibility of HandBrake. (VPAT or otherwise)
+
+Should you find an issue with our application that is impacting a users ability to perform actions, please feel free to raise a [GitHub Issue](https://github.com/HandBrake/HandBrake/issues)
+
 
 ## Does the HandBrake app collect any information or telemetry from the system?
 
