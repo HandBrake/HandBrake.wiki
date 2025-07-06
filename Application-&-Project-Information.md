@@ -63,6 +63,10 @@ We digitally sign our software releases with [OpenPGP](https://github.com/HandBr
 
 We also provide [checksums](https://github.com/HandBrake/HandBrake/wiki/Checksums) for verification of the integrity of the download. 
 
+Any security issues will be noted in our [Release Notes](https://github.com/HandBrake/HandBrake/releases) and where relevant, an advisory may also be published on our [GitHub Security Page](https://github.com/HandBrake/HandBrake/security).
+
+We do not fill out any form of questionaries or provide any security scan results.
+
 ## How long will a version of HandBrake be supported?
 
 We do not provide end-of-life dates for HandBrake Versions. When new major versions are released, old versions will no longer receive updates.
