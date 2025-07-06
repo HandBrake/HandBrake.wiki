@@ -71,10 +71,11 @@ We do not fill out any form of questionaries or provide any security scan result
 
 We do not provide end-of-life dates for HandBrake Versions. When new major versions are released, old versions will no longer receive updates.
 
-## Does HandBrake require an internet connection or cloud services to operate?
+## Does HandBrake require an internet connection, account or cloud services to operate?
 
-No. It does not require an internet connection or utilise any cloud services to perform these actions. 
-It runs entirely local to the machine it's been run on and is not a service.
+* HandBrake is a native desktop application.
+* It does not require an internet connection, any cloud services or an account to operate. 
+* It runs entirely local to the machine it's been run.
 
 HandBrake does have a built-in update checker that can be optionally used for software updates. This can be disabled in preferences and is opt-in.
 
