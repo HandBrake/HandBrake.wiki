@@ -1,114 +1,160 @@
+# HandBrake — Application and Project Information
+
+This page answers common questions about HandBrake, including its licensing, distribution, privacy, security, support, and use in business environments.
+
 ## What is HandBrake?
 
-HandBrake is an open source desktop application for transcoding video and audio files.
+HandBrake is a free, open-source desktop application for transcoding video files.
 
-For more information on what the application does and how to use it, please see our [documentation](https://handbrake.fr/docs/en/latest/introduction/about.html)
+For more information about its features and how to use it, see the [HandBrake documentation](https://handbrake.fr/docs/en/latest/introduction/about.html).
 
-HandBrake is free software and NO purchase is required. 
+HandBrake is free to download and use. No purchase or subscription is required.
 
 ## Where can I find the official HandBrake website?
 
-The official website is https://handbrake.fr
-The project development is on Github under https://github.com/HandBrake/
+The official HandBrake website is [https://handbrake.fr](https://handbrake.fr).
 
-**All other websites** that mention / offer HandBrake are 3rd party and not associated with this project.
-Please use caution when using 3rd party sites and watch out for possible scams!
+The project's source code and development activity are hosted on [GitHub](https://github.com/HandBrake/HandBrake).
 
-## Who runs the HandBrake Project? Is there a Legal Entity or Sponsor?
+For Linux users, HandBrake is also available through [Flathub](https://flathub.org/apps/fr.handbrake.ghb).
 
-HandBrake does not have a legal entity, sponsors or corporation managing the project.
+**Beware of unofficial downloads.** HandBrake is free software. Third-party websites may distribute modified, outdated, or potentially unsafe versions. The HandBrake team cannot verify or support software distributed independently by third parties.
 
-This is a volunteer project run by a few developers in our free time.
+For recommended download methods, see the [official installation documentation](https://handbrake.fr/docs/en/latest/get-handbrake/where-to-get-handbrake.html).
 
-## Where is HandBrake's "Country of Origin"?
+## Who runs the HandBrake project? Is there a legal entity or sponsor?
 
-Being an open source project, HandBrake has contributors from all over the world.
+HandBrake is a volunteer-maintained open-source project. It does not have a dedicated corporation or legal entity managing the project, and it is not funded or sponsored by a central organisation.
 
-Our core team is currently split between the EU, US and UK. The vast majority of contributions come from these regions. 
+Development and maintenance are carried out by community contributors in their own time.
 
-HandBrake makes use of many 3rd party libraries. These are listed on our [Thanks](https://github.com/HandBrake/HandBrake/blob/master/THANKS.markdown) page. Please refer to each individual project for information about its origin.
+## Where is the HandBrake project based (Country of Origin)?
 
-## Do you have an Address or Telephone Number?
+HandBrake is an international open-source project with contributors from multiple countries.
 
-No. We do not have an office or telephone line. There is no legal entity behind the project. 
+The locations of individual contributors do not establish a single country of origin for the project however the primary contributors to HandBrake are based in the EU, US and UK.
 
-## Can I use HandBrake in our business?
+HandBrake also uses third-party libraries and other components. Information about these dependencies and their respective projects can be found in the [HandBrake acknowledgements](https://github.com/HandBrake/HandBrake/blob/master/THANKS.markdown).
 
-Yes. HandBrake is free and open-source software and can be used in a business setting.
+## Does HandBrake have an office address or telephone number?
 
-Please see https://github.com/HandBrake/HandBrake/blob/master/LICENSE for our License information. 
-A full copy of the GPLv2 open source license is provided and can be referred to here: https://github.com/HandBrake/HandBrake/blob/master/COPYING
+The project does not operate a central office or telephone support line.
 
-HandBrake includes a number of 3rd party libraries. More information about these projects can be found on our https://github.com/HandBrake/HandBrake/blob/master/THANKS.markdown page. 
-You do not need to install any 3rd party software. HandBrake is completely self-contained. 
+HandBrake is maintained by volunteers rather than a dedicated commercial organisation.
 
-## Do you provide commercial grade support or warranty?
+For assistance, please see the [community support options](https://handbrake.fr/community.php).
 
-No. Being a volunteer project, we are not able to offer this. 
-For help, [community support](https://handbrake.fr/community.php) is available via our forums or IRC chat.
+## Can HandBrake be used in a business?
 
-We also provide extensive [documentation](https://handbrake.fr/docs/)
+Yes. HandBrake can be used in commercial and business environments under the terms of its applicable open-source licence.
 
-## Do I need an account or subscription to use HandBrake?
+HandBrake is licensed under the [GNU General Public License, version 2 (GPLv2)](https://github.com/HandBrake/HandBrake/blob/master/COPYING). The project's licence information is available in the [LICENSE file](https://github.com/HandBrake/HandBrake/blob/master/LICENSE).
 
-No, HandBrake runs entirely locally on your system. No account or subscription is required to use it. 
+HandBrake also incorporates third-party libraries and components. Their respective licences and notices should be reviewed where relevant, particularly when redistributing HandBrake or incorporating it into another product.
 
-## Where is the Privacy Policy for HandBrake?
+The dependencies included with an official distribution generally mean that users do not need to install separate copies of HandBrake's bundled libraries manually. Operating-system components and other platform requirements may still apply.
 
-Our [Privacy Policy](https://handbrake.fr/privacy.php) can be found on the on our main website.
+Organisations are responsible for determining how the software and its licence terms apply to their own use and distribution arrangements.
 
-## Where is the Security Policy for HandBrake?
+## Does HandBrake provide commercial support or a warranty?
 
-Our [Security Policy](https://github.com/HandBrake/HandBrake/security/policy) can be found on GitHub
+No. HandBrake is a volunteer-maintained project and does not provide commercial support contracts or a dedicated enterprise support service.
 
-We digitally sign our software releases with [OpenPGP](https://github.com/HandBrake/HandBrake/wiki/OpenPGP)
+For help using the application, please consult:
 
-We also provide [checksums](https://github.com/HandBrake/HandBrake/wiki/Checksums) for verification of the integrity of the download. 
+- [HandBrake documentation](https://handbrake.fr/docs/)
+- [Community support](https://handbrake.fr/community.php)
+- [GitHub issue tracker](https://github.com/HandBrake/HandBrake/issues)
 
-Any security issues will be noted in our [Release Notes](https://github.com/HandBrake/HandBrake/releases) and where relevant, an advisory may also be published on our [GitHub Security Page](https://github.com/HandBrake/HandBrake/security).
+Please refer to the applicable licence for information about warranty and liability terms.
 
-We do not fill out any form of questionaries or provide any security scan results.
+## Is an account or subscription required?
 
-## How long will a version of HandBrake be supported?
+No. HandBrake does not require an account, registration, or subscription to use the application.
 
-We do not provide end-of-life dates for HandBrake Versions. When new major versions are released, old versions will no longer receive updates.
+Video processing takes place locally on the user's computer rather than through a HandBrake-hosted cloud service.
 
-## Does HandBrake require an internet connection, account or cloud services to operate?
+## Does HandBrake require an internet connection or cloud services?
 
-* HandBrake is a native desktop application.
-* It does not require an internet connection, any cloud services or an account to operate. 
-* It runs entirely local to the machine it's been run.
+No. An internet connection is not required for normal video transcoding.
 
-HandBrake does have a built-in update checker that can be optionally used for software updates. This can be disabled in preferences and is opt-in.
+HandBrake is a native desktop application and processes media locally on the computer where it is running.
 
-## Does HandBrake Integrate with any social media platforms?
+The application includes an optional update-checking feature. When enabled, this feature makes network requests to check for available updates. It can be disabled in the application's preferences.
 
-No, HandBrake does not use or integrate to any social media platform. 
+## Where can I find HandBrake's privacy policy?
 
-## Can you provide accessibility documentation? 
+The [HandBrake Privacy Policy](https://handbrake.fr/privacy.php) is available on the official website.
 
-No, we do not provide any documentation on accessibility of HandBrake. (VPAT or otherwise)
+### Does the HandBrake application collect telemetry or information about my media?
 
-Should you find an issue with our application that is impacting a users ability to perform actions, please feel free to raise a [GitHub Issue](https://github.com/HandBrake/HandBrake/issues)
+The HandBrake application does not collect telemetry, usage statistics, or logs from the user's computer for transmission to the project. It also does not collect information about the source or encoded video content for transmission to the project.
 
+**Update checking:** When update checking is enabled, HandBrake periodically makes an HTTPS request to the project's update service, currently documented as:
 
-## Does the HandBrake app collect any information or telemetry from the system?
+`https://handbrake.fr/appcast.x86_64.xml`
 
-- The HandBrake app does NOT collect any telemetry, usage statistics or log data from the machine.
-- The HandBrake app does NOT collect any information related to your source or encoded video content. 
+This request may be recorded in the web server's logs, including the connecting IP address and potentially the HandBrake version supplied in HTTP headers.
 
-If Update Checking is enabled:
-- HandBrake periodically makes a standard https call out to https://handbrake.fr/appcast.x86_64.xml.  
-  - This will appear in our web server log files (including your IP address and may include the HandBrake version in the HTTP headers). 
-  - The update check can be disabled in preferences.
+Update checking can be disabled in the application's preferences.
 
-## What about 3rd party versions of HandBrake?
+For further information about website and server-log handling, please refer to the [Privacy Policy](https://handbrake.fr/privacy.php).
 
-Since HandBrake is open source and distributed under the GPL v2 license, anyone is free to publish their own, or modified versions of HandBrake. The HandBrake team has no control over 3rd party versions of the software so you should use caution when using 3rd party versions. 
+## Does HandBrake integrate with social media platforms?
 
-The official HandBrake application is only available via https://handbrake.fr  https://github.com/HandBrake/  and https://flathub.org/apps/fr.handbrake.ghb
+HandBrake does not provide built-in social media integration as part of its core video-transcoding functionality.
 
-## Is HandBrake available on any App Stores?
-HandaBrake is only available through https://handbrake.fr, https://github.com/HandBrake
+## Where can I find HandBrake's security policy?
 
-For Linux users, HandBrake is additionally available on  [FlatHub](https://flathub.org/apps/fr.handbrake.ghb)
+The [HandBrake Security Policy](https://github.com/HandBrake/HandBrake/security/policy) explains how to report security vulnerabilities and describes the project's security-reporting practices.
+
+The project also publishes information to help users verify the integrity and authenticity of official releases:
+
+- [OpenPGP signatures](https://github.com/HandBrake/HandBrake/wiki/OpenPGP)
+- [Checksums](https://github.com/HandBrake/HandBrake/wiki/Checksums)
+- [Release notes](https://github.com/HandBrake/HandBrake/releases)
+- [GitHub Security Advisories](https://github.com/HandBrake/HandBrake/security)
+
+Users should obtain downloads from the recommended official distribution channels and follow the published verification instructions where applicable.
+
+The HandBrake project does not complete third-party security questionnaires or provide third-party security scan reports.
+
+## How long is each version of HandBrake supported?
+
+HandBrake does not publish a fixed support lifecycle or advance end-of-life schedule for individual releases.
+
+Under the project's published policy, previous releases become end-of-life when a new version is released. Older versions do not receive ongoing updates.
+
+Users are encouraged to upgrade to the latest official release.
+
+For current release information, see the [GitHub releases page](https://github.com/HandBrake/HandBrake/releases).
+
+## Does HandBrake provide accessibility documentation?
+
+The project does not currently provide a Voluntary Product Accessibility Template (VPAT) or equivalent formal accessibility assessment.
+
+If you encounter an accessibility barrier or an issue that prevents you from using part of the application, please report it through the [GitHub issue tracker](https://github.com/HandBrake/HandBrake/issues).
+
+Providing clear steps to reproduce the issue, along with relevant application and operating-system details, can help the project investigate it.
+
+## What about third-party versions of HandBrake?
+
+HandBrake is open-source software. Subject to the applicable licence terms, third parties may redistribute or modify the source code and publish their own builds.
+
+The HandBrake team does not control independently produced versions and cannot guarantee their integrity, behaviour, feature set, or security.
+
+Third-party versions may differ from official releases and may not be supported by the HandBrake team.
+
+For recommended download sources and guidance on avoiding unofficial builds, consult the [official installation documentation](https://handbrake.fr/docs/en/latest/get-handbrake/where-to-get-handbrake.html).
+
+## Is HandBrake available through app stores or package repositories?
+
+HandBrake's recommended distribution channels include:
+
+- **Official website:** [https://handbrake.fr](https://handbrake.fr) — the primary source for official downloads.
+- **GitHub:** [https://github.com/HandBrake/HandBrake](https://github.com/HandBrake/HandBrake) — source code, development activity, and release information.
+- **Flathub:** [HandBrake on Flathub](https://flathub.org/apps/fr.handbrake.ghb) — a distribution channel for Linux users.
+
+Other app stores, package repositories, and download sites may offer their own builds. Their availability does not necessarily mean that the HandBrake team publishes, maintains, or supports those builds.
+
+For the latest supported download and installation options, always refer to the [official HandBrake documentation](https://handbrake.fr/docs/en/latest/get-handbrake/where-to-get-handbrake.html).
