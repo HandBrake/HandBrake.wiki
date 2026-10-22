@@ -86,7 +86,7 @@ The application includes an optional update-checking feature. When enabled, this
 
 The [HandBrake Privacy Policy](https://handbrake.fr/privacy.php) is available on the official website.
 
-### Does the HandBrake application collect telemetry or information about my media?
+## Does the HandBrake application collect telemetry or information about my media?
 
 The HandBrake application does not collect telemetry, usage statistics, or logs from the user's computer for transmission to the project. It also does not collect information about the source or encoded video content for transmission to the project.
 
