@@ -34,6 +34,25 @@ Replacing the filename with the specific filename you wish to find the hash for.
 
 ## Current Release
 
+### Version (1.12.0)
+| File | Size | SHA256 |
+| ---| ---| ---|
+| HandBrake-1.12.0-arm64-Win_GUI.exe | 18.9 | 9debfe988de1818d2053079007e9c13f8875379f07b5abf27942d11195b8de73 |
+| HandBrake-1.12.0-arm64-Win_GUI.zip | 27.62 | 8fe6040bb48d8da5deba1fa6dff1a5d34cec6164c60201c069bad6ab96784826 |
+| HandBrake-1.12.0-source.tar.bz2 | 11.29 | 333af0e30046b5e1e1d5cdd81973f1fdb2a76a2265a85590d5cc74126369bd21 |
+| HandBrake-1.12.0-x86_64-Win_GUI.exe | 25.55 | 11935f48c0b8414c8ff944e3e24e19783980493522a0853f70e44f2e8bfdca67 |
+| HandBrake-1.12.0-x86_64-Win_GUI.zip | 35.18 | 435b2ade519e2229fc1cc2268c8440578b4324d7d1a9ab3caf29749719a95c9f |
+| HandBrake-1.12.0-x86_64.flatpak | 31.63 | 8d3e562526c93a5cecb099a6cde0afacc74ce36264cb4b0ac9365842adcd691b |
+| HandBrake-1.12.0.dmg | 48.79 | 8d3de56b9a72146bb1804e53af56a97816509f98f478a520e8ea15499ed31309 |
+| HandBrake.Plugin.IntelMediaSDK-1.12.0-x86_64.flatpak | 13.64 | 3a17f921f585f9c02d55ca0016ab4d2a70030e237164697dc846bcc2905208f5 |
+| HandBrakeCLI-1.12.0-win-aarch64.zip | 19.5 | 9984145a51a5b6d3454764addbd8b519f75b4430d3e37a89e4c73cafd2f58838 |
+| HandBrakeCLI-1.12.0-win-x86_64.zip | 26 | 1b2e6b7dbd78e434d681a5171f779358ea0b4b73392fc182804c146bd37af4b7 |
+| HandBrakeCLI-1.12.0.dmg | 37.99 | bc0a8722a1af428f85c3708f28454f3e9cf3b650a525894aa5a9e86403fd2dd5 |
+| LibHB-1.12.0-win-aarch64.zip | 19.76 | 9fa7f4ed0f9afb824e69f10af44623e6702d4f4b9e022fd42a2a5bce2a46e382 |
+| LibHB-1.12.0-win-x86_64.zip | 26.42 | b14e948590d1bbf7bffcdeaf8782d2e12205608e79a9b9328acf55f4143d7f3b |
+
+## Previous Releases
+
 ### Version (1.11.2)
 | File | Size | SHA256 |
 | ---| ---| ---|
@@ -50,9 +69,6 @@ Replacing the filename with the specific filename you wish to find the hash for.
 | HandBrakeCLI-1.11.2.dmg | 36.42 | 14463aa81038aaa3ce421dc6cee65fd6c82fdabda040931541ccca38939299fa |
 | LibHB-1.11.2-win-aarch64.zip | 18.71 | 20770e521765b03a93533b5a44f4b97c5d66eeb600f9037f83890596ea7e3ceb |
 | LibHB-1.11.2-win-x86_64.zip | 24.99 | d9bd679822f2c313f4918e7833eb2f57a9d2ceeb7ed0152343bc99c9cb44bdb0 |
-
-
-## Previous Releases
 
 ### Version (1.11.1)
 | File | Size | SHA256 |
